@@ -11,3 +11,15 @@
 *.lai
 *.la
 *.a
+
+# Rust build artifacts
+/target/
+
+# Backup files
+*~
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
